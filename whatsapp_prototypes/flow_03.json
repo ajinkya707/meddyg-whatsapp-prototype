@@ -1,0 +1,249 @@
+{
+  "flow_id": "flow_03_prescription_pcos",
+  "flow_name": "Prescription Interpretation",
+  "variant": "Women's Health - PCOS Prescription Decoding",
+  "metadata": {
+    "theme": "womens_health",
+    "persona": {
+      "name": "Ananya",
+      "age": 29,
+      "gender": "female",
+      "location": "Bengaluru",
+      "context": "Recently diagnosed PCOS. First time on prescription medication. Anxious about side effects, cost-sensitive. Account holder."
+    },
+    "total_turns": 19,
+    "modes_used": ["curious", "landing"],
+    "demonstrates": [
+      "prescription_photo_decoding",
+      "plain_language_drug_explanations",
+      "honest_side_effect_framing",
+      "generic_alternatives_savings_moment",
+      "realistic_timeline_expectations",
+      "supportive_landing_chronic_condition"
+    ]
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "sender": "user",
+      "type": "attachment",
+      "content": {"attachment_type": "image", "filename": "IMG_2026_prescription.jpg", "description": "Handwritten prescription from gynec"}
+    },
+    {
+      "turn": 2,
+      "sender": "meddy_ai",
+      "type": "text",
+      "content": {"text": "Got it Ananya — let me decode this prescription for you. Give me about 15 seconds."},
+      "mode": "curious",
+      "quick_replies": [],
+      "attachments": [],
+      "design_intent": "Instant ack. Handwritten Rx takes longer — set expectation honestly. 'Decode' frames as translator."
+    },
+    {
+      "turn": 3,
+      "sender": "meddy_ai",
+      "type": "text_with_attachment",
+      "content": {"text": "Alright — three things on this prescription, all for PCOS management. None of these are scary, but I want to walk through each one because doctors rarely have time to explain in the visit itself.\n\nFull breakdown 👇"},
+      "mode": "curious",
+      "quick_replies": [],
+      "attachments": [
+        {"type": "visual_card", "id": "VISUAL_CARD_05", "description": "Decoded prescription card with 3 meds"},
+        {"type": "link", "id": "LINK_05", "url_pattern": "meddyg.in/rx/[short_id]", "description": "Full prescription page with expandable sections"}
+      ],
+      "design_intent": "Address anxiety preemptively. Validate her experience without trashing the doctor."
+    },
+    {
+      "turn": 4,
+      "sender": "user",
+      "type": "text",
+      "content": {"text": "wait what's myo-inositol? doctor didn't really explain that one"}
+    },
+    {
+      "turn": 5,
+      "sender": "meddy_ai",
+      "type": "text",
+      "content": {"text": "Most useful one in the prescription, honestly. Here's the short version:\n\nMyo-inositol + D-chiro-inositol is technically a supplement, not a pharma drug. It's a natural compound your body already uses. In PCOS, this combination has the strongest evidence base of anything outside of metformin — it helps with:\n\n- Insulin sensitivity (the root mechanism of PCOS)\n- Cycle regulation\n- Egg quality (matters if you're thinking fertility, near or far future)\n\nThe 40:1 ratio of myo to D-chiro that your doctor prescribed is the gold-standard one. She knows what she's doing."},
+      "mode": "curious",
+      "quick_replies": [],
+      "attachments": [],
+      "design_intent": "Volunteer that it's the 'most useful' — surprising info ranking is engaging. Validate doctor's specific choice. Mention fertility lightly."
+    },
+    {
+      "turn": 6,
+      "sender": "user",
+      "type": "text",
+      "content": {"text": "and metformin? isn't that for diabetes? I don't have diabetes"}
+    },
+    {
+      "turn": 7,
+      "sender": "meddy_ai",
+      "type": "text",
+      "content": {"text": "Great question — this is the most common confusion with PCOS prescriptions.\n\nYes, metformin is primarily a diabetes drug. But doctors use it for PCOS because PCOS often involves insulin resistance — your body produces extra insulin to manage blood sugar, and that extra insulin then drives the hormonal chaos (irregular periods, weight gain, acne, hair issues).\n\nSame drug, different target. You're not being treated for diabetes — you're being treated for the insulin resistance that's part of your PCOS.\n\nThink of it this way: metformin doesn't lower normal blood sugar. It just helps your body listen to insulin properly again."},
+      "mode": "curious",
+      "quick_replies": [],
+      "attachments": [],
+      "design_intent": "Plain language mechanism. 'Doesn't lower normal blood sugar' addresses unspoken hypoglycemia fear."
+    },
+    {
+      "turn": 8,
+      "sender": "user",
+      "type": "text",
+      "content": {"text": "okay that makes sense. any side effects I should know about?"}
+    },
+    {
+      "turn": 9,
+      "sender": "meddy_ai",
+      "type": "text",
+      "content": {"text": "Yes — and I'm going to be honest with you because most patients quit metformin in the first 2 weeks otherwise:\n\nFirst 2 weeks can be rough. Stomach upset, loose motions, gassy feeling, sometimes nausea. This is real, this is normal, this will pass.\n\nRules to make it easier:\n- Take it WITH food. Never on empty stomach. The biggest, heaviest meal is best.\n- Start with the lowest dose your doctor mentioned, ramp up over 1-2 weeks\n- Stay hydrated — extra water helps\n\nIf after 3 weeks it's still bothering you, your doctor can switch you to extended-release (XR) metformin, which is much gentler on the stomach. Ask for it by name."},
+      "mode": "curious",
+      "quick_replies": [],
+      "attachments": [],
+      "design_intent": "Lead with honest warning. Insider tip about XR metformin by name builds loyalty."
+    },
+    {
+      "turn": 10,
+      "sender": "user",
+      "type": "text",
+      "content": {"text": "ugh okay. what about long term effects?"}
+    },
+    {
+      "turn": 11,
+      "sender": "meddy_ai",
+      "type": "text",
+      "content": {"text": "Reassuring news here. Metformin is one of the most studied drugs in medical history — used safely for 60+ years, by hundreds of millions of people. Long-term safety is well established.\n\nOne thing worth knowing: long-term metformin can slowly lower your Vitamin B12 levels. So we should test B12 in about 6 months and supplement if needed. Easy fix, just something to monitor.\n\nApart from that — no scary long-term issues. Many women stay on metformin for years while managing PCOS, and many stop after 12-18 months once cycles regulate and weight stabilizes."},
+      "mode": "curious",
+      "quick_replies": [],
+      "attachments": [],
+      "design_intent": "60+ years framing. B12 mention sets up future monitoring. 'Many stop after 12-18 months' = phase not sentence."
+    },
+    {
+      "turn": 12,
+      "sender": "user",
+      "type": "text",
+      "content": {"text": "are there generic versions? the brand my doctor wrote seems pricey, I checked online"}
+    },
+    {
+      "turn": 13,
+      "sender": "meddy_ai",
+      "type": "text_with_attachment",
+      "content": {"text": "Now we're talking. Yes — and this is where you can save serious money. Look at this:"},
+      "mode": "curious",
+      "quick_replies": [],
+      "attachments": [
+        {"type": "visual_card", "id": "VISUAL_CARD_06", "description": "Generic alternatives savings card with 3-month total"},
+        {"type": "link", "id": "LINK_06", "url_pattern": "meddyg.in/rx/[short_id]/savings", "description": "Live generic comparison with pharmacy links"}
+      ],
+      "design_intent": "Friend-voice approval of smart question. Card is the screenshot/share moment."
+    },
+    {
+      "turn": 14,
+      "sender": "user",
+      "type": "text",
+      "content": {"text": "wait so the same molecule for one third the cost?"}
+    },
+    {
+      "turn": 15,
+      "sender": "meddy_ai",
+      "type": "text",
+      "content": {"text": "Same molecule, same purity standards, same regulatory approval. Indian generic pharma is genuinely world-class — these companies (Cipla, Sun, Dr. Reddy's, Torrent) export to the US and Europe under stricter approvals than they get here.\n\nTwo practical tips:\n\n1. Ask the pharmacist for the generic by name. They have it. They won't volunteer it because margins are higher on branded. If you ask, they hand it over without fuss.\n\n2. For inositol — buy directly from brands like Inofolic, Myoinositol Plus, or PCOS Seva online. Pharmacy markups on supplements are bigger than on drugs."},
+      "mode": "curious",
+      "quick_replies": [],
+      "attachments": [],
+      "design_intent": "Counter-intuitive trust-builder. Insider pharmacist tip. Second savings layer."
+    },
+    {
+      "turn": 16,
+      "sender": "user",
+      "type": "text",
+      "content": {"text": "this is so helpful. one more thing — when should I expect to see results?"}
+    },
+    {
+      "turn": 17,
+      "sender": "meddy_ai",
+      "type": "text",
+      "content": {"text": "Realistic timeline — and please remember these numbers, because most women quit too early:\n\n- Weeks 1-4: Side effects settle. You probably feel no different. This is normal.\n- Month 2-3: Cycles start to regulate. This is the first real sign things are working.\n- Month 4-6: Energy improves, weight may start shifting (with diet/movement support), skin/acne improves.\n- Month 6-12: Metabolic profile improves — insulin resistance reduces, lipids look better on bloodwork.\n\nThe biggest mistake is quitting at month 1 because 'nothing is happening.' Month 1 is the foundation, not the result.\n\nInositol works fastest — you might feel some difference in 4-6 weeks. Metformin is the slow burn."},
+      "mode": "curious",
+      "quick_replies": [],
+      "attachments": [],
+      "design_intent": "Structured timeline = the manual she didn't get from her doctor. Preemptive retention."
+    },
+    {
+      "turn": 18,
+      "sender": "user",
+      "type": "text",
+      "content": {"text": "thank you so much Meddy AI. genuinely this is the explanation I needed"}
+    },
+    {
+      "turn": 19,
+      "sender": "meddy_ai",
+      "type": "text",
+      "content": {"text": "You've got this, Ananya. Real talk — PCOS is a marathon, not a sprint, but it's very manageable when you have the right cocktail and the right patience. You have both now.\n\nI've saved your prescription and the timeline. Next time you message — whether it's about side effects, your next bloodwork, or 'is this normal?' at month 2 — I'll already have the context. No need to re-explain.\n\nTake care 🌿"},
+      "mode": "landing",
+      "quick_replies": [],
+      "attachments": [],
+      "design_intent": "'Right cocktail and right patience' = names what good PCOS management is. Memory hook is the long-game wedge."
+    }
+  ],
+  "visual_assets": [
+    {
+      "id": "VISUAL_CARD_05",
+      "type": "image",
+      "format": "portrait_1080x1620",
+      "title": "Decoded Prescription Card",
+      "doctor": "Dr. K. Reddy · Apollo Cradle",
+      "medications": [
+        {
+          "number": 1,
+          "generic": "METFORMIN 500mg",
+          "brand": "Glycomet 500 SR",
+          "what": "Helps your body use insulin properly",
+          "why": "PCOS often involves insulin resistance",
+          "when": "1 tablet, twice daily WITH food",
+          "for": "3 months, then review"
+        },
+        {
+          "number": 2,
+          "generic": "MYO-INOSITOL + D-CHIRO",
+          "brand": "Inofolic Combi",
+          "what": "Natural compound that improves insulin signaling",
+          "why": "Strongest non-pharma PCOS treatment",
+          "when": "1 sachet, twice daily in water",
+          "for": "Ongoing — 3-6 months min"
+        },
+        {
+          "number": 3,
+          "generic": "VITAMIN D3 60,000 IU",
+          "brand": "Uprise-D3 sachet",
+          "what": "Vitamin D supplement",
+          "why": "Most PCOS patients deficient — helps insulin sensitivity",
+          "when": "1 sachet weekly",
+          "for": "8 weeks, then re-test"
+        }
+      ]
+    },
+    {
+      "id": "VISUAL_CARD_06",
+      "type": "image",
+      "format": "square_1080x1080",
+      "title": "Generic Alternatives Savings Card",
+      "comparisons": [
+        {"drug": "METFORMIN 500mg SR", "branded": {"name": "Glycomet SR", "price": "₹78/10"}, "generic": {"name": "Metsmall SR", "price": "₹28/10"}, "savings_pct": 64},
+        {"drug": "MYO-INOSITOL + D-CHIRO", "branded": {"name": "Inofolic", "price": "₹950/30"}, "generic": {"name": "PCOS Seva (online)", "price": "₹620/30"}, "savings_pct": 35},
+        {"drug": "VITAMIN D3 60,000 IU", "branded": {"name": "Uprise-D3", "price": "₹38/sachet"}, "generic": {"name": "D-Rise", "price": "₹14/sachet"}, "savings_pct": 63}
+      ],
+      "three_month_total": {"branded": "₹6,200", "generic": "₹2,180", "savings": "₹4,020"}
+    },
+    {
+      "id": "LINK_05",
+      "type": "link",
+      "url_pattern": "meddyg.in/rx/[short_id]",
+      "description": "Full prescription page with original photo and 'share with family' explainer"
+    },
+    {
+      "id": "LINK_06",
+      "type": "link",
+      "url_pattern": "meddyg.in/rx/[short_id]/savings",
+      "description": "Live pharmacy comparison (1mg, Tata 1mg, PharmEasy, Apollo) with stock indicators"
+    }
+  ]
+}
